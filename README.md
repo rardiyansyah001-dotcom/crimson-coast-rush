@@ -1,8 +1,8 @@
 # Crimson Coast Rush
 
-[![make.fun](https://make.fun/badge.svg)](https://make.fun/bounty/best-racing-game-20261202-2000)
-[![make.fun entry](https://make.fun/badge-entry.svg)](https://make.fun/bounty/best-racing-game-20261202-2000)
-[![make.fun game](https://make.fun/badge-game.svg)](https://make.fun/bounty/best-racing-game-20261202-2000)
+[![make.fun · best-racing-game-20261202-2000](https://make.fun/badge/best-racing-game-20261202-2000.svg)](https://make.fun/bounty/best-racing-game-20261202-2000?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+[![rank](https://make.fun/badge/best-racing-game-20261202-2000/rardiyansyah001-dotcom/crimson-coast-rush/rank.svg)](https://make.fun/bounty/best-racing-game-20261202-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+[![reward](https://make.fun/badge/best-racing-game-20261202-2000/rardiyansyah001-dotcom/crimson-coast-rush/reward.svg)](https://make.fun/bounty/best-racing-game-20261202-2000?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
 
 A pseudo-3D sunset grand prix for the make.fun **"Make the best racing game"** bounty. No top-down map, no flat circuit — you drive into the sunset down a curving coastal highway, past palms, dunes and neon towers, against seven rivals and live traffic.
 
